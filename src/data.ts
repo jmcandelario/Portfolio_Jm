@@ -9,13 +9,13 @@ const video = (id: string): MediaItem => ({ source: `https://www.youtube-nocooki
 export const PersonalInfo: AboutMeData = {
   name: "Jm Candelario",
   role: "Game Developer",
-  logo: undefined, // optional, e.g. "/images/logo.png". Without one, your initials are shown
-  headline: "Hi, I'm Jm Candelario. I make",
+  logo: "/images/Mello_PFP1.png", // optional, e.g. "/images/logo.png". Without one, your initials are shown
+  headline: "Hi, I'm Jm. I make",
   headlineHighlight: "games people love to play.",
   introduction: "A short intro about you: what you make, the engine and languages you use, and what you're working on right now.",
-  image: "/images/Profile.jpg",
+  image: "/images/Mello_PFP.png",
   aboutImage: undefined, // optional second photo for the About section, defaults to image
-  cvUrl: "/files/YOUR_CV.pdf", // set to undefined to hide the CV buttons
+  cvUrl: "/files/Jm_Resume.pdf", // set to undefined to hide the CV buttons
   aboutTitle: "A little about me",
   bio: [
     "Tell your story here. How did you get into making games, and what do you love about it?",
@@ -23,13 +23,13 @@ export const PersonalInfo: AboutMeData = {
     "Finish with what you're looking for next, like a role, collaborations or freelance work.",
   ],
   skills: [
-    { title: "Game development", items: ["Unity", "Gameplay programming", "Multiplayer", "Shaders", "Level design"] },
-    { title: "Engineering", items: ["C#", "C++", "TypeScript", "Git"] },
+    { title: "Game development", items: ["Unity", "Gameplay programming", "AR Developement", "Game Design", "Level design"] },
+    { title: "Engineering", items: ["C#", "C++", "Git"] },
   ],
   stats: [
     { value: "5+", label: "Years making games" },
-    { value: "4", label: "Games released" },
-    { value: "PC · Mobile", label: "Platforms" },
+    { value: "2", label: "Games released" },
+    { value: "PC · WebAR", label: "Platforms" },
   ],
   contactText: "I'm open to game development roles and collaborations. If you're hiring or building something cool, reach out.",
 };

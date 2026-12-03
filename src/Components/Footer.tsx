@@ -33,16 +33,6 @@ const Footer: React.FC = () => (
       <span>
         © {new Date().getFullYear()} {PersonalInfo.name}
       </span>
-      <span>
-        Built with the free{" "}
-        <a href="https://github.com/solilius/portfolio-template" target="_blank" rel="noopener noreferrer">
-          portfolio template
-        </a>{" "}
-        by{" "}
-        <a href="https://solilius.github.io/portfolio/" target="_blank" rel="noopener noreferrer">
-          Sol Elan
-        </a>
-      </span>
     </Inner>
   </Bar>
 );
