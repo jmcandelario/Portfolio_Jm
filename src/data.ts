@@ -7,10 +7,10 @@ const shots = (folder: string, files: string[]): MediaItem[] =>
 const video = (id: string): MediaItem => ({ source: `https://www.youtube-nocookie.com/embed/${id}`, type: MediaType.YouTube });
 
 export const PersonalInfo: AboutMeData = {
-  name: "Your Name",
+  name: "Jm Candelario",
   role: "Game Developer",
   logo: undefined, // optional, e.g. "/images/logo.png". Without one, your initials are shown
-  headline: "Hi, I'm Your Name. I make",
+  headline: "Hi, I'm Jm Candelario. I make",
   headlineHighlight: "games people love to play.",
   introduction: "A short intro about you: what you make, the engine and languages you use, and what you're working on right now.",
   image: "/images/Profile.jpg",
@@ -36,10 +36,10 @@ export const PersonalInfo: AboutMeData = {
 
 // Shown in the hero and the contact section. Remove the ones you don't use. Icons: see src/iconPaths.ts
 export const socials: Link[] = [
-  { icon: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/YOUR_NAME" },
-  { icon: "github", label: "GitHub", url: "https://github.com/YOUR_NAME" },
-  { icon: "itch", label: "itch.io", url: "https://YOUR_NAME.itch.io" },
-  { icon: "email", label: "Email", url: "mailto:you@example.com" },
+  { icon: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/jm-candelario-473985322/" },
+  { icon: "github", label: "GitHub", url: "https://github.com/jmcandelario" },
+  { icon: "itch", label: "itch.io", url: "https://kazellojm.itch.io" },
+  { icon: "email", label: "Email", url: "mellokazuha@gmail.com" },
 ];
 
 // Optional big showcase for your main game. Set to undefined to hide it.
