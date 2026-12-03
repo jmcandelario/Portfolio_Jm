@@ -9,37 +9,39 @@ const video = (id: string): MediaItem => ({ source: `https://www.youtube-nocooki
 export const PersonalInfo: AboutMeData = {
   name: "Jm Candelario",
   role: "Game Developer",
-  logo: "/images/Mello_PFP1.png", // optional, e.g. "/images/logo.png". Without one, your initials are shown
-  headline: "Hi, I'm Jm. I make",
-  headlineHighlight: "games people love to play.",
-  introduction: "A short intro about you: what you make, the engine and languages you use, and what you're working on right now.",
+  logo: "/images/Augma.png", // optional, e.g. "/images/logo.png". Without one, your initials are shown
+  headline: "Hi, I'm Jm.",
+  headlineHighlight: "Connecting the digital world with the real world.",
+  introduction: "Hi! I'm Jm, a developer passionate about building interactive worlds and connecting digital experiences with the real world.",
   image: "/images/Mello_PFP.png",
   aboutImage: undefined, // optional second photo for the About section, defaults to image
   cvUrl: "/files/Jm_Resume.pdf", // set to undefined to hide the CV buttons
-  aboutTitle: "A little about me",
+  aboutTitle: "Beyond the Screen",
   bio: [
-    "Tell your story here. How did you get into making games, and what do you love about it?",
-    "Add a second paragraph about your experience: studios, teams, game jams, or the projects you're proudest of.",
-    "Finish with what you're looking for next, like a role, collaborations or freelance work.",
+    "My journey into game development started with my curiosity about how games work and how interactive worlds are created. What began as an interest grew into a passion for programming, designing gameplay mechanics.",
+    "I've worked on different Game dev projects, including a roguelike game inspired by Philippine folklore, and I also hands-on experience as an AR / Game Programmer. These experiences helped me explore game development and immersive AR technology.",
+    "I'm always looking to learn, and explore new possibilities in game and AR development. I'm interested in creating immersive experiences and working with people who share the same passion for building something meaningful.",
   ],
   skills: [
-    { title: "Game development", items: ["Unity", "Gameplay programming", "AR Developement", "Game Design", "Level design"] },
-    { title: "Engineering", items: ["C#", "C++", "Git"] },
+    { title: "Game development", items: ["Unity (2D / 3D)", "Gameplay programming", "AR Developement", "Game Design", "Level design", "Game Mechanics", "ScriptableObjects", "Pathfinding", ] },
+    { title: "Engineering", items: ["C#", "C++", "Git", "WebAR", "Java", "Python", "Luau"] },
   ],
   stats: [
     { value: "5+", label: "Years making games" },
     { value: "2", label: "Games released" },
     { value: "PC · WebAR", label: "Platforms" },
   ],
-  contactText: "I'm open to game development roles and collaborations. If you're hiring or building something cool, reach out.",
+  contactText: "I'm open to game development roles and collaborations. If you're hiring or building something cool, or just want to talk games, reach out.",
 };
 
 // Shown in the hero and the contact section. Remove the ones you don't use. Icons: see src/iconPaths.ts
 export const socials: Link[] = [
-  { icon: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/jm-candelario-473985322/" },
-  { icon: "github", label: "GitHub", url: "https://github.com/jmcandelario" },
-  { icon: "itch", label: "itch.io", url: "https://kazellojm.itch.io" },
-  { icon: "email", label: "Email", url: "mellokazuha@gmail.com" },
+  { icon: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/jm-candelario-473985322/", description: "Best for work and roles", },
+  { icon: "github", label: "GitHub", url: "https://github.com/jmcandelario", description: "Code and projects", },
+  { icon: "itch", label: "Itch.io", url: "https://kazellojm.itch.io", description: "Play my games", },
+  { icon: "instagram", label: "Instagram", url: "https://www.instagram.com/mk.gamedev_/", description: "Behind the scenes", },
+  { icon: "youtube", label: "Youtube", url: "https://www.youtube.com/channel/UChiG6pbTVXtGP31kHEued9g", description: "Gameplay videos"},
+  { icon: "x", label: "X", url: "https://x.com/KazuhaMell17005", description: "Dev updates", },
 ];
 
 // Optional big showcase for your main game. Set to undefined to hide it.

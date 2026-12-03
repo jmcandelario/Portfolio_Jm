@@ -39,6 +39,7 @@ export interface Link {
   icon: IconName;
   label: string;
   url: string;
+  description?: string;
 }
 
 export interface Game {

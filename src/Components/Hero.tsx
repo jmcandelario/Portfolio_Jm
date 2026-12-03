@@ -66,6 +66,18 @@ const Badge = styled.span`
   }
 `;
 
+const BadgeGroup = styled.div`
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-self: flex-start;
+
+  @media (max-width: 900px) {
+    align-self: center;
+    justify-content: center;
+  }
+`;
+
 const Title = styled.h1`
   font-family: var(--font-hero);
   font-size: clamp(2.6rem, 6vw, 4.4rem);
@@ -201,10 +213,20 @@ const Hero: React.FC = () => (
   <Wrapper id="top">
     <Grid>
       <Copy>
-        <Badge>
-          <i />
-          {PersonalInfo.role}
-        </Badge>
+        <BadgeGroup>
+          <Badge>
+            <i />
+            Game Developer
+          </Badge>
+          <Badge>
+            <i />
+            Gameplay Programming
+          </Badge>
+          <Badge>
+            <i />
+            AR Developer
+          </Badge>
+        </BadgeGroup>
         <Title>
           {PersonalInfo.headline} <em>{PersonalInfo.headlineHighlight}</em>
         </Title>

@@ -147,7 +147,7 @@ const Contact: React.FC = () => {
                 </span>
                 <span>
                   <b>{s.label}</b>
-                  <small>{handle(s.url)}</small>
+                  <small>{s.description}</small>
                 </span>
               </Channel>
             ))}
