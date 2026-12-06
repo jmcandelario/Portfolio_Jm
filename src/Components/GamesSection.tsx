@@ -226,9 +226,7 @@ const coverOf = (game: Game) => game.cover ?? game.media.find((m) => m.type === 
 
 const GameCard: React.FC<{ game: Game; onOpen: () => void }> = ({ game, onOpen }) => {
   const cover = asset(coverOf(game));
-  const hasVideo = game.media.some(
-  (m) => m.type === MediaType.YouTube || m.type === MediaType.Video
-);
+  const hasVideo = game.media.some((m) => m.type === MediaType.YouTube);
 
   return (
     <Card>

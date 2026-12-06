@@ -36,12 +36,12 @@ export const PersonalInfo: AboutMeData = {
 
 // Shown in the hero and the contact section. Remove the ones you don't use. Icons: see src/iconPaths.ts
 export const socials: Link[] = [
-  { icon: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/jm-candelario-473985322/", description: "Best for work and roles", },
-  { icon: "github", label: "GitHub", url: "https://github.com/jmcandelario", description: "Code and projects", },
-  { icon: "itch", label: "Itch.io", url: "https://kazellojm.itch.io", description: "Play my games", },
-  { icon: "instagram", label: "Instagram", url: "https://www.instagram.com/mk.gamedev_/", description: "Behind the scenes", },
-  { icon: "youtube", label: "Youtube", url: "https://www.youtube.com/channel/UChiG6pbTVXtGP31kHEued9g", description: "Gameplay videos"},
-  { icon: "x", label: "X", url: "https://x.com/KazuhaMell17005", description: "Dev updates", },
+  { icon: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/jm-candelario-473985322/" },
+  { icon: "github", label: "GitHub", url: "https://github.com/jmcandelario" },
+  { icon: "itch", label: "itch.io", url: "https://kazellojm.itch.io/" },
+  { icon: "youtube", label: "YouTube", url: "https://www.youtube.com/channel/UChiG6pbTVXtGP31kHEued9g" },
+  { icon: "instagram", label: "Instagram", url: "https://www.instagram.com/mk.gamedev_/" },
+  { icon: "x", label: "Twitter", url: "https://x.com/KazuhaMell17005" },
 ];
 
 // Optional big showcase for your main game. Set to undefined to hide it.
@@ -90,13 +90,13 @@ export const games: Game[] = [
     media: shots("GAME_NAME", ["Screenshot_3.jpg", "Screenshot_4.jpg"]),
   },
   {
-    name: "Course Project",
-    description: "Something you built while learning. Credit the course with the source field.",
+    name: "Gravity Shift",
+    description: "single-player, side-scrolling endless runner game.",
     genres: ["Platformer"],
     kind: "course",
     platforms: [Platform.Windows],
     engine: GameEngine.Unity,
-    links: [{ icon: "github", label: "Source code", url: "https://github.com/YOUR_NAME/YOUR_REPO" }],
+    links: [{ icon: "github", label: "Source code", url: "https://github.com/jmcandelario/Gravity_Shift" }],
     source: { name: "Course name (Udemy)", url: "https://www.udemy.com/" },
     media: shots("GAME_NAME", ["GravityS2.png", "GravityS1.png"]),
   },

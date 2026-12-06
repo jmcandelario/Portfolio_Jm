@@ -73,8 +73,7 @@ const Stage = styled.div`
   background: var(--stage);
 
   img,
-  iframe,
-  video {
+  iframe {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -130,8 +129,7 @@ const Thumb = styled.button<{ $active: boolean }>`
     opacity: 1;
   }
 
-  img,
-  video {
+  img {
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -303,16 +301,6 @@ const GameModal: React.FC<GameModalProps> = ({ game, startIndex = 0, onClose }) 
                 allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
                 allowFullScreen
               />
-            ) : current.type === MediaType.Video ? (
-              <video
-                key={current.source}
-                controls
-                playsInline
-                preload="metadata"
-              >
-                <source src={asset(current.source)} type="video/mp4" />
-                Your browser does not support HTML video.
-              </video>
             ) : (
               <img key={current.source} src={asset(current.source)} alt={`${game.name} screenshot ${index + 1}`} />
             )}
@@ -338,18 +326,8 @@ const GameModal: React.FC<GameModalProps> = ({ game, startIndex = 0, onClose }) 
                   onClick={() => setIndex(i)}
                   aria-label={`Show media ${i + 1}`}
                 >
-                  {m.type === MediaType.YouTube ? (
-                    <video 
-                      src={asset(m.source)}
-                      muted
-                      playsInline
-                      preload="metadata"
-                    />
-                  ) : ( 
-                    <img src={mediaThumb(m)} alt="" loading="lazy" />
-                  )}
-
-                  {(m.type === MediaType.YouTube || m.type === MediaType.Video) && <PlayGlyph $size={24} />}
+                  <img src={mediaThumb(m)} alt="" loading="lazy" />
+                  {m.type === MediaType.YouTube && <PlayGlyph $size={24} />}
                 </Thumb>
               ))}
             </Thumbs>
