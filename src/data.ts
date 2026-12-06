@@ -5,11 +5,10 @@ import { AboutMeData, Featured, Game, GameEngine, Link, MediaItem, MediaType, Pl
 const shots = (folder: string, files: string[]): MediaItem[] =>
   files.map((f) => ({ source: `/images/games/${folder}/${f}`, type: MediaType.Image }));
 const video = (id: string): MediaItem => ({ source: `https://www.youtube-nocookie.com/embed/${id}`, type: MediaType.YouTube });
-const localVideo = (folder: string, file: string): MediaItem => ({ source: `/images/games/${folder}/${file}`, type: MediaType.Video });
 
 export const PersonalInfo: AboutMeData = {
   name: "Jm Candelario",
-  role: "Augma Verse",
+  role: "Game Developer",
   logo: "/images/Augma.png", // optional, e.g. "/images/logo.png". Without one, your initials are shown
   headline: "Hi, I'm Jm.",
   headlineHighlight: "Connecting the digital world with the real world.",
@@ -28,7 +27,7 @@ export const PersonalInfo: AboutMeData = {
     { title: "Engineering", items: ["C#", "C++", "Git", "WebAR", "Java", "Python", "Luau"] },
   ],
   stats: [
-    { value: "8+", label: "Years making games" },
+    { value: "5+", label: "Years making games" },
     { value: "2", label: "Games released" },
     { value: "PC · WebAR", label: "Platforms" },
   ],
@@ -91,35 +90,15 @@ export const games: Game[] = [
     media: shots("GAME_NAME", ["Screenshot_3.jpg", "Screenshot_4.jpg"]),
   },
   {
-    name: "Gravity Shift",
-    description: "Malayari side-scrolling endless runner game .",
-    genres: ["Platformer", "Action"],
+    name: "Course Project",
+    description: "Something you built while learning. Credit the course with the source field.",
+    genres: ["Platformer"],
     kind: "course",
     platforms: [Platform.Windows],
     engine: GameEngine.Unity,
-    links: [{ icon: "github", label: "Source code", url: "https://github.com/jmcandelario/Gravity_Shift" }],
+    links: [{ icon: "github", label: "Source code", url: "https://github.com/YOUR_NAME/YOUR_REPO" }],
     source: { name: "Course name (Udemy)", url: "https://www.udemy.com/" },
-<<<<<<< HEAD
     media: shots("GAME_NAME", ["GravityS2.png", "GravityS1.png"]),
   },
-  {
-    name: "Monkey Math",
-    description: "Use your math skills to attack enemies with the correct number types.",
-    genres: ["Educational", "Action"],
-    kind: "course",
-    platforms: [Platform.Windows],
-    engine: GameEngine.Unity,
-    links: [{ icon: "github", label: "Source code", url: "https://github.com/jmcandelario/Monkey_Math" }],
-    source: { name: "Course name (Udemy)", url: "https://www.udemy.com/" },
-    media: [ 
-      ...shots("GAME_NAME", [
-        "MonkeyM1.png", "MonkeyM2.png", "MonkeyM3.png"
-      ]),
-      localVideo("GAME_NAME", "MonkeyMV.mp4")
-    ],
-    
-=======
-    media: shots("GAME_NAME", ["GravityS1.jpg", "GravityS2.jpg"]),
->>>>>>> parent of 4feb22e (Monkey1)
-  },
+
 ];
