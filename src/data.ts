@@ -8,7 +8,7 @@ const video = (id: string): MediaItem => ({ source: `https://www.youtube-nocooki
 
 export const PersonalInfo: AboutMeData = {
   name: "Jm Candelario",
-  role: "Game Developer",
+  role: "Augma Verse",
   logo: "/images/Augma.png", // optional, e.g. "/images/logo.png". Without one, your initials are shown
   headline: "Hi, I'm Jm.",
   headlineHighlight: "Connecting the digital world with the real world.",
@@ -27,7 +27,7 @@ export const PersonalInfo: AboutMeData = {
     { title: "Engineering", items: ["C#", "C++", "Git", "WebAR", "Java", "Python", "Luau"] },
   ],
   stats: [
-    { value: "5+", label: "Years making games" },
+    { value: "8+", label: "Years making games" },
     { value: "2", label: "Games released" },
     { value: "PC · WebAR", label: "Platforms" },
   ],
@@ -90,14 +90,14 @@ export const games: Game[] = [
     media: shots("GAME_NAME", ["Screenshot_3.jpg", "Screenshot_4.jpg"]),
   },
   {
-    name: "Course Project",
-    description: "Something you built while learning. Credit the course with the source field.",
-    genres: ["Platformer"],
+    name: "Gravity Shift",
+    description: "Malayari side-scrolling endless runner game .",
+    genres: ["Platformer", "Action"],
     kind: "course",
     platforms: [Platform.Windows],
     engine: GameEngine.Unity,
-    links: [{ icon: "github", label: "Source code", url: "https://github.com/YOUR_NAME/YOUR_REPO" }],
+    links: [{ icon: "github", label: "Source code", url: "https://github.com/jmcandelario/Gravity_Shift" }],
     source: { name: "Course name (Udemy)", url: "https://www.udemy.com/" },
-    media: shots("GAME_NAME", ["Screenshot_4.jpg", "Screenshot_2.jpg"]),
+    media: shots("GAME_NAME", ["GravityS1.jpg", "GravityS2.jpg"]),
   },
 ];

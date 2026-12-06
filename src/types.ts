@@ -12,6 +12,7 @@ export enum Platform {
   Web = "Web",
   Console = "Console",
   VR = "VR",
+  WebAR = "WebAR",
 }
 
 export enum GameEngine {
