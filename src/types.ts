@@ -26,6 +26,7 @@ export enum GameEngine {
 export enum MediaType {
   Image = "image",
   YouTube = "youtube",
+  Video = "video",
 }
 
 // original = your own game, jam = game jam entry, course = made while following a course

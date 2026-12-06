@@ -5,6 +5,7 @@ import { AboutMeData, Featured, Game, GameEngine, Link, MediaItem, MediaType, Pl
 const shots = (folder: string, files: string[]): MediaItem[] =>
   files.map((f) => ({ source: `/images/games/${folder}/${f}`, type: MediaType.Image }));
 const video = (id: string): MediaItem => ({ source: `https://www.youtube-nocookie.com/embed/${id}`, type: MediaType.YouTube });
+const localVideo = (folder: string, file: string): MediaItem => ({ source: `/images/games/${folder}/${file}`, type: MediaType.Video });
 
 export const PersonalInfo: AboutMeData = {
   name: "Jm Candelario",
@@ -109,6 +110,12 @@ export const games: Game[] = [
     engine: GameEngine.Unity,
     links: [{ icon: "github", label: "Source code", url: "https://github.com/jmcandelario/Monkey_Math" }],
     source: { name: "Course name (Udemy)", url: "https://www.udemy.com/" },
-    media: shots("GAME_NAME", ["MonkeyM1.png", "MonkeyM2.png", "MonkeyM3.png"]),
+    media: [ 
+      ...shots("GAME_NAME", [
+        "MonkeyM1.png", "MonkeyM2.png", "MonkeyM3.png"
+      ]),
+      localVideo("GAME_NAME", "MonkeyMV.mp4")
+    ],
+    
   },
 ];
