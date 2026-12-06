@@ -92,13 +92,14 @@ export const games: Game[] = [
   },
   {
     name: "Gravity Shift",
-    description: "Malayari side-scrolling endless runner game.",
+    description: "Malayari side-scrolling endless runner game .",
     genres: ["Platformer", "Action"],
     kind: "course",
     platforms: [Platform.Windows],
     engine: GameEngine.Unity,
     links: [{ icon: "github", label: "Source code", url: "https://github.com/jmcandelario/Gravity_Shift" }],
     source: { name: "Course name (Udemy)", url: "https://www.udemy.com/" },
+<<<<<<< HEAD
     media: shots("GAME_NAME", ["GravityS2.png", "GravityS1.png"]),
   },
   {
@@ -117,5 +118,8 @@ export const games: Game[] = [
       localVideo("GAME_NAME", "MonkeyMV.mp4")
     ],
     
+=======
+    media: shots("GAME_NAME", ["GravityS1.jpg", "GravityS2.jpg"]),
+>>>>>>> parent of 4feb22e (Monkey1)
   },
 ];
