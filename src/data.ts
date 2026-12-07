@@ -93,7 +93,7 @@ export const games: Game[] = [
     name: "Gravity Shift",
     description: "single-player, side-scrolling endless runner game.",
     genres: ["Endless Runner", "Action"],
-    kind: "course",
+    kind: "original",
     platforms: [Platform.Windows],
     engine: GameEngine.Unity,
     links: [{ icon: "github", label: "Source code", url: "https://github.com/jmcandelario/Gravity_Shift" }],
@@ -110,6 +110,17 @@ export const games: Game[] = [
     links: [{ icon: "github", label: "Source code", url: "https://github.com/jmcandelario/Monkey_Math" }],
     source: { name: "Course name (Udemy)", url: "https://www.udemy.com/" },
     media: shots("GAME_NAME", ["MonkeyM1.png", "MonkeyM2.png", "MonkeyM3.png", "MonkeyM4.png"]),
+  },
+  {
+    name: "Robo Strike",
+    description: "Fight through enemy space platforms and survive intense robot battles.",
+    genres: ["Shooter", "Action"],
+    kind: "course",
+    platforms: [Platform.Windows],
+    engine: GameEngine.Unity,
+    links: [{ icon: "github", label: "Source code", url: "https://github.com/jmcandelario/Robo-Strike" }],
+    source: { name: "Course name (Udemy)", url: "https://www.udemy.com/" },
+    media: shots("GAME_NAME", ["RoboS1.png", "RoboS2.png", "RoboS3.png"]),
   },
 
 ];
