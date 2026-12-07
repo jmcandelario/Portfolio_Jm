@@ -8,7 +8,7 @@ const video = (id: string): MediaItem => ({ source: `https://www.youtube-nocooki
 
 export const PersonalInfo: AboutMeData = {
   name: "Jm Candelario",
-  role: "Game Developer",
+  role: "Augma Verse",
   logo: "/images/Augma.png", // optional, e.g. "/images/logo.png". Without one, your initials are shown
   headline: "Hi, I'm Jm.",
   headlineHighlight: "Connecting the digital world with the real world.",
@@ -27,7 +27,7 @@ export const PersonalInfo: AboutMeData = {
     { title: "Engineering", items: ["C#", "C++", "Git", "WebAR", "Java", "Python", "Luau"] },
   ],
   stats: [
-    { value: "5+", label: "Years making games" },
+    { value: "7+", label: "Years making games" },
     { value: "2", label: "Games released" },
     { value: "PC · WebAR", label: "Platforms" },
   ],
@@ -92,13 +92,24 @@ export const games: Game[] = [
   {
     name: "Gravity Shift",
     description: "single-player, side-scrolling endless runner game.",
-    genres: ["Platformer"],
+    genres: ["Endless Runner", "Action"],
     kind: "course",
     platforms: [Platform.Windows],
     engine: GameEngine.Unity,
     links: [{ icon: "github", label: "Source code", url: "https://github.com/jmcandelario/Gravity_Shift" }],
     source: { name: "Course name (Udemy)", url: "https://www.udemy.com/" },
-    media: shots("GAME_NAME", ["GravityS2.png", "GravityS1.png"]),
+    media: [video("utvPxK5g8zc"), ...shots("GAME_NAME", ["GravityS2.png", "GravityS1.png"])],
+  },
+  {
+    name: "Monkey Math",
+    description: "Use your math skills to attack enemies with the correct number types.",
+    genres: ["Educational", "Puzzle"],
+    kind: "course",
+    platforms: [Platform.Windows],
+    engine: GameEngine.Unity,
+    links: [{ icon: "github", label: "Source code", url: "https://github.com/jmcandelario/Monkey_Math" }],
+    source: { name: "Course name (Udemy)", url: "https://www.udemy.com/" },
+    media: shots("GAME_NAME", ["MonkeyM1.png", "MonkeyM2.png", "MonkeyM3.png", "MonkeyM4.png"]),
   },
 
 ];

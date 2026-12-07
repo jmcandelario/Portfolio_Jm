@@ -280,7 +280,7 @@ const GamesSection: React.FC = () => {
           <SectionHeader>
             <Eyebrow>Portfolio</Eyebrow>
             <SectionTitle>{featured ? "More games I've made" : "Games I've made"}</SectionTitle>
-            <SectionLead>Click any game for screenshots, video and links.</SectionLead>
+            <SectionLead>Original projects, game jam entries and the course projects where i learned the craft. Click any game for screenshots and video.</SectionLead>
           </SectionHeader>
           {shownFilters.length > 2 && (
           <Filters role="tablist">
