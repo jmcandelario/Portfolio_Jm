@@ -133,5 +133,16 @@ export const games: Game[] = [
     source: { name: "Course name (Udemy)", url: "https://www.udemy.com/" },
     media: shots("GAME_NAME", ["VoidS1.png", "VoidS2.png", "VoidS3.png", "VoidS4.png"]),
   },
+  {
+    name: "Meow Jump",
+    description: "Guide a cute cat across floating platforms as long as possible without falling into the water.",
+    genres: ["Platformer", "Casual"],
+    kind: "course",
+    platforms: [Platform.Windows],
+    engine: GameEngine.Unity,
+    links: [{ icon: "github", label: "Source code", url: "https://github.com/jmcandelario/Meow-Jump" }],
+    source: { name: "Course name (Udemy)", url: "https://www.udemy.com/" },
+    media: shots("GAME_NAME", ["MeowJ1.png", "MeowJ2.png", "MeowJ3.png",]),
+  },
 
 ];
