@@ -122,5 +122,16 @@ export const games: Game[] = [
     source: { name: "Course name (Udemy)", url: "https://www.udemy.com/" },
     media: shots("GAME_NAME", ["RoboS1.png", "RoboS2.png", "RoboS3.png"]),
   },
+  {
+    name: "Void Survivor",
+    description: "Survive against terrifying creatures in a dangerous forest by using weapons.",
+    genres: ["Survival", "First-Person", "Action"],
+    kind: "course",
+    platforms: [Platform.Windows],
+    engine: GameEngine.Unity,
+    links: [{ icon: "github", label: "Source code", url: "https://github.com/jmcandelario/Void-Survivor" }],
+    source: { name: "Course name (Udemy)", url: "https://www.udemy.com/" },
+    media: shots("GAME_NAME", ["VoidS1.png", "VoidS2.png", "VoidS3.png", "VoidS4.png"]),
+  },
 
 ];
